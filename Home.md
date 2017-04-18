@@ -2,7 +2,7 @@
   dashborad 是一款可视化的报表工具。
 # 二、安装调试
 ## 1、复制git地址
-![](http://julyme.com/attachment/20170418/6584a798522d44bda97cfe7b921f9e28.png)
+![](https://julyme.com/attachment/20170418/6584a798522d44bda97cfe7b921f9e28.png)
 ## 2、在eclpse上创建本地仓库
 ![](http://julyme.com/attachment/20170418/22a5c28331d0439ab1a07505986e1938.png)
 ![](http://julyme.com/attachment/20170418/2a5f623a942c4775a800e32026034477.png)
